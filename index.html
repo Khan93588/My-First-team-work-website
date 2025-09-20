@@ -1,0 +1,2879 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Smart</title>
+  <link rel="icon" type="image" href="Citycons_plane_icon-icons.com_67921.ico">
+  <!-- css external -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap Link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+  <!-- Font Awesome Cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+  <!-- aos -->
+  
+
+
+  <!-- online fonts -->
+  <link href="https://fonts.cdnfonts.com/css/justus" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/gloock-2" rel="stylesheet">
+
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html" id="logo"><span>T</span>ravel <span>S</span>mart</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span><i class="fa-solid fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <div class="nav-item dropdown">
+            <!-- Add dropdown-toggle class to enable the dropdown -->
+            <a class="nav-link dropdown-toggle dp" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Trip Catalog
+            </a>
+            <!-- Dropdown Menu -->
+            <ul class="dropdown-menu dp">
+              <li><a class="dropdown-item" href="#trip-catalog">Destinations</a></li>
+
+              <li><a class="dropdown-item" href="#Activity">Activities</a></li>
+
+              <li><a href="#Transaport" class="dropdown-item">Transaport</a></li>
+            </ul>
+          </div>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#book">Booking</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" href="#package">SpecialDeals</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+
+          <div class="nav-item dropdown">
+            <!-- Add dropdown-toggle class to enable the dropdown -->
+            <a class="nav-link dropdown-toggle dp" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Tour review
+            </a>
+            <!-- Dropdown Menu -->
+            <ul class="dropdown-menu dp">
+              <li><a class="dropdown-item" href="#rating">Rating</a></li>
+
+              <li><a class="dropdown-item" href="#feedback">Destination</a></li>
+
+             
+            </ul>
+          </div>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+
+        </ul>
+
+        <a href="#filters" class="filters nav-link" data-bs-toggle="modal" data-bs-target="#staticBackdrop">Search Here
+          <span><i class="fa-sharp fa-solid fa-magnifying-glass"></i></span></a>
+      </div>
+    </div>
+  </nav>
+  <!-- home section -->
+
+  <div class="home">
+    <div class="content">
+      <h5>Let's Tour Together</h5>
+      <h1>Visit <span class="changecontent"></span></h1>
+      <a href="#book" class="boook">Book Place</a>
+    </div>
+  </div>
+
+
+  <!-- about section -->
+  <section class="about ani" id="about" data-aos="fade-up">
+    <div class="container">
+
+      <div class="main-txt">
+        <h1 data-aos="fade-up"> <span>A</span>bout <span>U</span>s</h1>
+      </div>
+
+      <div class="row" style="margin-top: 50px;">
+
+        <div class="col-md-6 py-3 py-md-0">
+          <div class="card abimg" data-aos="fade-up">
+            <img src="about-img.png" alt="">
+          </div>
+        </div>
+
+        <div class="col-md-6 py-3 py-md-0" data-aos="fade-up">
+          <h2>How Travel Smart Works</h2>
+          <p>At Travel Smart, we believe that travel is not just about visiting new places—it's about
+            experiencing
+            cultures, embracing adventures, and creating lasting memories. Our mission is to make your travel
+            experience
+            smooth, personalized, and unforgettable.</p>
+          <h3><b>Why Choose Us</b></h3>
+          <p>With Travel Smart, you’re not just booking a trip—you’re embarking on a carefully crafted journey.
+            From
+            personalized itineraries to expert advice, we make sure your travel is hassle-free and full of
+            wonderful
+            experiences.
+            <br>
+            Let Travel Smart be your gateway to the world!
+          </p>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- trip catalog -->
+  <section id="trip-catalog" class="trip-catalog">
+    <div class="container">
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>T</span>rip <span>C</span>atalog</h1> <br>
+      </div>
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>D</span>estination</h1> <br>
+      </div>
+
+      <!-- 1 st european country -->
+      <!-- destination section -->
+      <section id="Bali">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Bali, Indonesia :</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Bali is a tropical paradise known for
+              its stunning beaches, cultural heritage, and beautiful rice terraces. Perfect for adventure seekers and
+              those looking to relax.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $1,200 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center"  data-aos="fade-up">
+            <img src="baliindo.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;"
+              data-aos="fade-up">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center "  data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollaps"
+            aria-expanded="false" aria-controls="hidecollapse" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+
+      <!-- adventures -->
+      <section id="advanture % adgallery" >
+        <div class="row">
+          <div class="col-md 6">
+            <div class="adventre-txt collapse" id="hidecollaps">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">"Experience Bali’s diverse activities, from the heights of
+                    paragliding and hiking to the depths of jet skiing and snorkeling in crystal-clear waters."</p>
+                  <ul class="lists">
+                    <li>• Paragliding</li>
+                    <li>• Jet skiing</li>
+                    <li>• Hiking</li>
+                    <li>• Snorkeling</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidecollaps">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">"Discover Bali’s top attractions: Uluwatu Temple, Tanah
+                      Lot, Tegallalang Rice Terraces, and the Monkey Forest."</p>
+                    <ul class="lists">
+                      <li>• Uluwatu Temple</li>
+                      <li>• Tanah Lot</li>
+                      <li>• Tegallalang Rice Terraces</li>
+                      <li>• Monkey Forest</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidecollaps">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Balli ,Indonesia Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">Discover the thrill of Bali's adventures,
+                  from breathtaking hikes up Mount Batur to exhilarating water sports along its pristine beaches.</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="balii palagriting.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="baliijet.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="ballihiking.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="baliisnokering.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+
+              </div>
+
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation" >
+        <div class="container collapse" id="hidecollaps">
+          <div class="row" >
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="baliihotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt collapse" id="hidecollaps" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Experience comfort and luxury with a
+                  range of accommodation options that cater to every preference and budget in Bali."</p>
+                <ul class="lists">
+                  <li><strong>◦ Bali Resort Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Hostel Bali Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦ Oceanview Resort :</strong> (4 Stars) - Ocean view, Pool, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+
+      <section id="transportation">
+        <div class="container collapse" id="hidecollaps">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore Bali with convenient
+                  transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                <ul class="lists">
+                  <li><strong>◦ Nearest Airport :</strong> Ngurah Rai (DPS),</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $1200, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $100 to $500 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img" data-aos="fade-up">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Place</a>
+        </div>
+      </section><br>
+      <hr class="hrtags"> <br>
+
+      <!-- european country 2 -->
+      <!-- destination section -->
+      <section class="france">
+        <div id="eiffitower">
+          <div class="Destination">
+            <div class="des-box1" data-aos="fade-up">
+              <h2 class="des-headings">France – Eiffel Tower, Paris</b></h2>
+              <p class="des-para"><strong class="sub-headings">Description:</strong> The Eiffel Tower in Paris is a
+                world-famous landmark, standing 330 meters tall. It offers stunning views of the city, with options to
+                dine at its restaurants or explore its observation decks. A must-see attraction, it sparkles every
+                night,
+                making it a magical experience for visitors.</p>
+              <p class="des-para"><strong class="sub-headings">Price:</strong> $3,200 for a 7-day individual tour.</p>
+            </div> <br>
+            <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+              <img src="eiffitower.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+            </div>
+          </div>
+          <!-- hide button -->
+          <div class="text-center" data-aos="fade-up">
+            <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollap"
+              aria-expanded="false" aria-controls="hidecollapse" id="seemore">
+              <b> See More</b>
+            </button>
+          </div>
+        </div>
+        <!-- destination section -->
+        <!-- adventures -->
+        <section id="advanture % adgallery">
+          <div class="row" >
+            <div class="col-md 6">
+              <div class="adventre-txt collapse" id="hidecollap">
+                <section id="Activities">
+                  <div class="adtivity-box">
+                    <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                    <p style="font-size: 18px; color: black;">
+                      "At the Eiffel Tower, visitors can enjoy panoramic city views, dine at gourmet restaurants, and
+                      experience the iconic nightly light show"</p>
+                    <ul class="lists">
+                      <li>• Climbing or Taking the Elevator to the top for panoramic views of Paris.</li>
+                      <li>• Dining at the Eiffel Tower restaurants, like Le Jules Verne.</li>
+                      <li>• Picnicking in the Champ de Mars park with a view of the tower</li>
+                      <li>• Seine River Cruise for a scenic boat tour with views of the Eiffel Tower and Paris landmarks
+                      </li>
+                    </ul>
+
+                  </div>
+                  <section id="Attraction">
+                    <div class="attraction-box collapse" id="hidecollap">
+                      <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                      </h2>
+                      <p style="font-size: 18px; color: black;">Nearby attractions to the Eiffel Tower include the
+                        scenic
+                        Champ de Mars park, the stunning Seine River, and the art-filled Musée du Quai Branly.</p>
+                      <ul class="lists">
+                        <li>• Charp de Mars park</li>
+                        <li>• Seine River</li>
+                        <li>• Trocadéro Gardens</li>
+                        <li>• Musée du Quai Branly</li>
+                      </ul>
+
+                    </div>
+                  </section>
+                </section>
+              </div>
+            </div>
+            <!-- adveture end -->
+            <!-- advantaures gallery -->
+            <div class="col-md-6">
+              <!--des-gallery -->
+              <div class="des-gallery collapse" id="hidecollap">
+                <div class="gallery-head">
+                  <h2 class="des-headings" style="text-align: center;">Eiffel Tower Adventures</h2>
+                  <p style="text-align: center; font-size: 18px; color: black;">
+                    At the Eiffel Tower, visitors can enjoy panoramic city views, dine at gourmet restaurants, and
+                    experience the iconic nightly light show..</p>
+                </div>
+                <!-- carosel -->
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                  <div class="carousel-inner adcarousel">
+                    <div class="carousel-item active">
+                      <img src="effi1.png" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="effi2.png" class="d-block w-100" alt="..." width="500px">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="effi3.png" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="effi4.png" class="d-block w-100" alt="...">
+                    </div>
+                  </div>
+                  <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+                </div>
+                <!-- carousel -->
+
+              </div>
+              <!-- des-gallery -->
+            </div>
+            <!-- advantaures gallery -->
+          </div>
+        </section>
+        <!-- accommodation -->
+        <section id="accommodation">
+          <div class="container collapse" id="hidecollap">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="accomma-box">
+                  <div class="hotel-img">
+                    <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                    <img src="efiihotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="accomma-txt collapse" id="hidecollap" style="margin-top: 90px;">
+                  <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                  <p style="text-align: center; font-size: 18px; color: black;">
+                    Nearby accommodations to the Eiffel Tower include luxury hotels like the Shangri-La Hotel Paris and
+                    boutique options such as Hôtel La Comtesse, offering stunning views of the tower.</p>
+                  <ul class="lists">
+                    <li><strong>◦ Effel Tower Resort Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                    <li><strong>◦ Effel Tower Bali Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                    <li><strong>◦ Seine River Resort :</strong> (4 Stars) - River view, Pool, Gym</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- transportation -->
+        <section id="transportation">
+          <div class="container collapse" id="hidecollap">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="accomma-txt" style="margin-top: 140px;">
+                  <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                  <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore france with
+                    convenient
+                    transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                  <ul class="lists">
+                    <li><strong>◦ Nearest Airport :</strong> Aéroport Charles de Gaulle</li>
+                    <li><strong>◦ Flight Price :</strong> $500 to $1000, </li>
+                    <li><strong>◦ Local buses, Car rentals :</strong> $50 to $500 </li>
+                    <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="accomma-box ">
+                  <div class="hotel-img">
+                    <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                    <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="#book" class="boook">Book Now</a>
+          </div>
+        </section>
+      </section><br>
+      <hr class="hrtags"> <br>
+      <!--  european country 3 -->
+      <section id="mount">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Japan – Mount Fuji</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Japan’s highest mountain, Mount Fuji,
+              is a stunning destination for hiking and sightseeing. It’s a symbol of Japan and offers a peaceful escape
+              into nature.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $5,200 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="japanmount.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#idecollapse"
+            aria-expanded="false" aria-controls="hidecollapse" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row">
+          <div class="col-md 6">
+            <div class="adventre-txt collapse" id="idecollapse">
+              <section id="Activities collapse" id="idecollapse">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">
+                    "Mount Fuji offers a range of activities from hiking and scenic lake views to relaxing hot springs
+                    and thrilling amusement parks, all framed by its majestic presence."</p>
+                  <ul class="lists">
+                    <li>• Hiking to the summit for breathtaking sunrise views.</li>
+                    <li>• Boating and fishing in the nearby lakes, especially Lake Kawaguchi.</li>
+                    <li>• Visiting hot springs (onsen), like those in Hakone, offering relaxing views of Mount Fuji</li>
+                    <li>• Paragliding for a unique aerial view of Mount Fuji and its surrounding landscapes</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="idecollapse">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Mount Fuji, Japan ka iconic peak, apne stunning summit
+                      views, picturesque Fuji Five Lakes, relaxing hot springs in Hakone, thrilling rides at Fuji-Q
+                      Highland, aur spiritual significance of Fujisan Sengen Shrine ke saath ek unforgettable experience
+                      offer karta hai.</p>
+                    <ul class="lists">
+                      <li>• Mount Fuji Summit </li>
+                      <li>• Fuji Five Lakes (Fujigoko)</li>
+                      <li>• Hakone </li>
+                      <li>• Fuji-Q Highland</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="idecollapse">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Mount Fuji Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">Discover the thrill of Mount Fuji's
+                  adventures, from breathtaking hikes up Mount Batur to exhilarating water sports along its pristine
+                  beaches.</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="mount1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="mount2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="mount3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="mount4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container collapse" id="idecollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="mounthotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt collapse" id="idecollapse" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Accommodation around Mount Fuji includes traditional ryokans, modern hotels, and cozy guesthouses,
+                  catering to various budgets and preferences.</p>
+                <ul class="lists">
+                  <li><strong>◦ Mount Fuji Resort Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Mount Fuji Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦ Fuji Five Lakes Resort :</strong> (4 Stars) - Fujigoko view, Pool, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+      <section id="transportation">
+        <div class="container collapse" id="idecollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore Bali with convenient
+                  transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                <ul class="lists">
+                  <li><strong>◦ Nearest Airport :</strong> Tokyo Haneda (HND)</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $1500, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $300 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box ">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section> <br>
+      <hr class="hrtags"> <br>
+      <!-- european country 4 -->
+      <section id="canals">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Italy – Venice Canals</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Venice’s beautiful canals and
+              historic architecture make it one of Italy’s most romantic cities. A gondola ride through the Grand Canal
+              is a magical experience.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $7,200 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="ccanalvenice.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+      </section>
+      <!-- hide button -->
+      <div class="text-center" data-aos="fade-up">
+        <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hideollapse" aria-expanded="false"
+          aria-controls="hidecollapse" id="seemore">
+          <b> See More</b>
+        </button>
+      </div>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row collapse" id="hideollapse">
+          <div class="col-md 6">
+            <div class="adventre-txt">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">
+                    Visitors to the Venice Canals can enjoy gondola rides, explore historic landmarks like St. Mark’s
+                    Square, walk across the iconic Rialto Bridge, and dine at charming canal-side restaurants.</p>
+                  <ul class="lists">
+                    <li>• Gondola rides</li>
+                    <li>• Exploring St. Mark’s Square and visiting landmarks like St. Mark’s Basilica and the Doge’s
+                      Palace.</li>
+                    <li>• Walking over the Rialto Bridge</li>
+                    <li>• Dining at canal-side restaurants</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-boxcollapse" id="hideollapse">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Popular attractions around the **Venice Canals** include
+                      St. Mark’s Basilica, the Doge’s Palace, Rialto Bridge, and the historic Bridge of Sighs.</p>
+                    <ul class="lists">
+                      <li>• St. Mark’s Basilica</li>
+                      <li>• Doge’s Palace </li>
+                      <li>• Rialto Bridge </li>
+                      <li>• Bridge of Sighs</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hideollapse">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;"> Venice Canals Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">Visitors to the Venice Canals can enjoy
+                  gondola rides, explore historic landmarks like St. Mark’s Square, walk across the iconic Rialto
+                  Bridge, and dine at charming canal-side restaurants..</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="canal1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="canal2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="canal3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="canal4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation ">
+        <div class="container collapse" id="hideollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="canalhotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Venice offers a range of accommodations, from luxury stays like Hotel Danieli overlooking the canals
+                  to charming boutique hotels like Ca' Sagredo in historic palazzos.</p>
+                <ul class="lists">
+                  <li><strong>◦ Venice Canals Resort Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Venice Canals Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦ Venice Canals Resort :</strong> (4 Stars) - Bridge of Sighs view, Pool, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+      <section id="transportation">
+        <div class="container collapse" id="hideollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore Bali with convenient
+                  transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                <ul class="lists">
+                  <li><strong>◦ Nearest Airport :</strong> Venice (VCE) Airport</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $1100, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $300 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section> <br>
+      <hr class="hrtags"> <br>
+      <!-- european country 5  -->
+      <section id="santi">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Santorini, Greece</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Santorini is a breathtaking island in
+              the Aegean Sea, known for its iconic white-washed buildings with blue domes perched on cliffs overlooking
+              the sea. Famous for its stunning sunsets, especially in the town of Oia, Santorini offers a perfect blend
+              of natural beauty and rich history</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $9,200 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="santorni.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollpse"
+            aria-expanded="false" aria-controls="hidecollapse" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row collapse" id="hidecollpse">
+          <div class="col-md 6">
+            <div class="adventre-txt">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">
+                    In Santorini, Greece, visitors can enjoy stunning sunsets in Oia, explore ancient Akrotiri, relax on
+                    volcanic beaches, take a boat tour of the caldera, and savor local wines at vineyards.</p>
+                  <ul class="lists">
+                    <li>• Watching the sunset in Oia </li>
+                    <li>• Exploring the ancient ruins of Akrotiri </li>
+                    <li>• Relaxing on unique beaches</li>
+                    <li>• Relaxing on unique beaches</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidecollpse">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Santorini is renowned for its stunning sunsets,
+                      picturesque villages, unique beaches, and ancient archaeological sites.</p>
+                    <ul class="lists">
+                      <li>• Oia Village</li>
+                      <li>• Fira: The vibrant capital city offering breathtaking caldera views, lively nightlife, and
+                        cultural attractions </li>
+                      <li>• Red Beach </li>
+                      <li>• Akrotiri Archaeological Site</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidecollpse">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;"> Santorini, Greece Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  In Santorini, Greece, visitors can enjoy stunning sunsets in Oia, explore ancient Akrotiri, relax on
+                  volcanic beaches, take a boat tour of the caldera, and savor local wines at vineyards</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="sant1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="sant2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="sant3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="sant4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container collapse" id="hidecollpse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="canalhotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Venice offers a range of accommodations, from luxury stays like Hotel Danieli overlooking the canals
+                  to charming boutique hotels like Ca' Sagredo in historic palazzos.</p>
+                <ul class="lists">
+                  <li><strong>◦ Venice Canals Resort Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Venice Canals Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦ Venice Canals Resort :</strong> (4 Stars) - Bridge of Sighs view, Pool, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+      <section id="transportation">
+        <div class="container collapse" id="hidecollpse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore Bali with convenient
+                  transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                <ul class="lists">
+                  <li><strong>◦ Nearest Airport :</strong> Thira Airport → Oia</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $1500, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $300 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section><br>
+      <hr class="hrtags"> <br>
+
+      <!-- pakistan marree -->
+      <section id="pak">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Pakistan, Marree</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Murree is a popular hill station in
+              Pakistan, known for its stunning landscapes and cool climate. Located in the northern region, it offers
+              lush green mountains, pine forests, and scenic views of the Himalayas. A favorite destination for both
+              local and international tourists, Murree features attractions like Mall Road, Pindi Point, and Patriata
+              (New Murree) with its chairlift. The area is also rich in wildlife and provides opportunities for hiking
+              and other outdoor activities, making it a perfect getaway for nature lovers.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $7,200 for a 7-day individual tour.</p>
+          </div> <br> 
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="MAREE.jpg" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidcollapse"
+            aria-expanded="false" aria-controls="hidecollapse" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row collapse" id="hidcollapse">
+          <div class="col-md 6">
+            <div class="adventre-txt">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">
+                    Murree offers a variety of activities for visitors, making it a vibrant destination year-round. Here
+                    are some popular activities to enjoy:.</p>
+                  <ul class="lists">
+                    <li>• Hiking and Trekking</li>
+                    <li>• Chairlift and Cable Car Ride </li>
+                    <li>• Snow Activities</li>
+                    <li>• Camping</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidcollapse">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Murree boasts several popular tourist attractions that
+                      draw visitors for their natural beauty and recreational opportunities. Here are some of the top
+                      spots.</p>
+                    <ul class="lists">
+                      <li>• Pindi Point</li>
+                      <li>• Kashmir Point </li>
+                      <li>• Ayubia National Park </li>
+                      <li>• St. Mary's Church:</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidcollapse">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Pakistan, Marree Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Murree offers a variety of adventures that cater to outdoor enthusiasts and nature lovers. Here’s a
+                  detailed look at some of the key adventures you can experience in Murree . Hiking and Trekking .
+                  Chairlift and Cable Car Rides. Snow Activities. Camping</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="sno.jpg" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="heiki.jpg" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="campi.jpg" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="chair.jpg" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container collapse" id="hidcollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="canalhotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Venice offers a range of accommodations, from luxury stays like Hotel Danieli overlooking the canals
+                  to charming boutique hotels like Ca' Sagredo in historic palazzos.</p>
+                <ul class="lists">
+                  <li><strong>◦ Shangrila Resort:</strong> - Bridge of Sighs view, Pool, Gym (4.8 <span> <i
+                        class="fa-solid fa-star "></i></span>)</li>
+                  <li><strong>◦ Pearl Continental Hotel:</strong> - WiFi, Pool, Spa (5.0)<span> <i
+                        class="fa-solid fa-star "></i></span></li>
+                  <li><strong>◦ Murree Marriott Hotel :</strong> - Free Breakfast, WiFi (4.0 <span> <i
+                        class="fa-solid fa-star "></i></span>) </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+      <section id="transportation">
+        <div class="container collapse" id="hidcollapse">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">"Seamlessly explore Marree with convenient
+                  transportation options, including taxis, rental scooters, and ride-sharing services."</p>
+                <ul class="lists">
+
+                  <li><strong>◦ Nearest Airport :</strong> islambad airport</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $800, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $300 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 18 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section>
+
+      <section id="huza">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Hunza Valley (Gilgit-Baltistan):</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> Famous for its stunning landscapes,
+              snow-capped mountains, and the serene Attabad Lake.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $1,000 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="huza.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollapse6"
+            aria-expanded="false" aria-controls="hidecollapse6" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row">
+          <div class="col-md 6">
+            <div class="adventre-txt collapse" id="hidecollapse6">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">Hunza Valley offers a mix of adventure, history, and
+                    breathtaking natural beauty, with activities like trekking, boating on Attabad Lake, and exploring
+                    ancient forts</p>
+                  <ul class="lists">
+                    <li>• Trekking</li>
+                    <li>• Boating on Attabad Lake</li>
+                    <li>• Visit Baltit & Altit Forts</li>
+                    <li>• Cherry Blossom Viewing</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidecollapse6">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Hunza Valley is a stunning mountainous region in Pakistan,
+                      known for its breathtaking landscapes, rich culture, and historic sites.</p>
+                    <ul class="lists">
+                      <li>• Baltit Fort – A historical fort offering stunning views of the valley.</li>
+                      <li>• Attabad Lake – A picturesque lake known for its vibrant blue waters.</li>
+                      <li>• Passu Cones – Striking peaks that are a popular spot for photography.</li>
+                      <li>• Karimabad – A cultural hub with shops, local cuisine, and panoramic views of the mountains.
+                      </li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidecollapse6">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Hunza Valley Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Hunza Valley offers a mix of adventure, history, and breathtaking natural beauty, with activities like
+                  trekking, boating on Attabad Lake, and exploring ancient forts</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="huza1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="huza2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="huza3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="huza4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box collapse" id="hidecollapse6">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="huzahotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt collapse" id="hidecollapse6" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Hunza Valley offers charming hotels with stunning views of the surrounding mountains, providing a
+                  perfect blend of comfort and natural beauty for travelers.</p>
+                <ul class="lists">
+                  <li><strong>◦ Hunza Valley Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Hunza Valley Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦Lake Resort :</strong> (4 Stars) - Lake view, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+
+      <section id="transportation">
+        <div class="container collapse" id="hidecollapse6">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">" Transportation in Hunza Valley includes
+                  local buses, private cars, and jeeps, with the nearest airport
+                  being Gilgit Airport, about 100 km away."</p>
+                <ul class="lists">
+
+                  <li><strong>◦ Nearest Airport :</strong> Gilgit Airport</li>
+                  <li><strong>◦ Flight Price :</strong> $500 to $800, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $200 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 48 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section> <br>
+      <hr class="hrtags"> <br>
+
+
+      <section id="Mohenjo-daro">
+        <div class="Destination">
+          <div class="des-box1" data-aos="fade-up">
+            <h2 class="des-headings">Mohenjo-daro (Sindh):</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> A UNESCO World Heritage site,
+              showcasing one of the most ancient civilizations in the world, the Indus Valley Civilization.</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $1,100 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="monjo.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollapse7"
+            aria-expanded="false" aria-controls="hidecollapse6" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row">
+          <div class="col-md 6">
+            <div class="adventre-txt collapse" id="hidecollapse7">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">Tourists at Mohenjo-daro can explore ancient ruins, visit
+                    the archaeological museum, walk through the Great Bath, and learn about the Indus Valley
+                    Civilization through guided tours.</p>
+                  <ul class="lists">
+                    <li>• Exploring the ancient ruins</li>
+                    <li>• Visiting the Mohenjo-daro Museum</li>
+                    <li>• Walking through the Great Bath</li>
+                    <li>• Guided tours of the archaeological site</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidecollapse7">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">
+                      Tourists at Mohenjo-daro can explore ancient ruins, visit the archaeological museum, walk through
+                      the Great Bath, and learn about the Indus Valley Civilization through guided tours.</p>
+                    <ul class="lists">
+                      <li>• The Great Bath – An ancient public water tank used by the Indus Valley Civilization.</li>
+                      <li>• The Stupa – A Buddhist structure built on top of the ruins.</li>
+                      <li>• The Assembly Hall – A large pillared building believed to be a gathering space.</li>
+                      <li>• The Residential Complexes – Explore the ancient streets and houses showcasing the advanced
+                        urban planning of the time</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidecollapse7">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Mohenjo-daro Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  "Mohenjo-daro: An ancient, sophisticated Indus Valley Civilization city showcasing 4,500-year-old
+                  advanced urban planning, architecture, water management, and art."</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="monjo1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="monjo2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="monjo3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="monjo4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box collapse" id="hidecollapse7">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="huzahotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt collapse" id="hidecollapse7" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  "Mohenjo-daro offers various accommodations catering to different budgets and preferences. Options
+                  range from luxury hotels like Hotel One and Indus Valley Hotel, providing modern amenities and
+                  stunning views, to budget-friendly choices like Mohenjo-daro Hotel and Sindh Hotel. Heritage Hotel
+                  Mohenjo-daro and Hotel Marhaba offer a blend of culture and comfort.</p>
+                <ul class="lists">
+                  <li><strong>◦ Mohenjo-daro Valley Hotel :</strong> (5 Stars) - WiFi, Spa</li>
+                  <li><strong>◦ Mohenjo-daro Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+
+      <section id="transportation">
+        <div class="container collapse" id="hidecollapse7">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">" Mohenjo-daro's transportation network
+                  offers convenient connectivity.Local transportation includes auto-rickshaws, taxis, and buses. Within
+                  Mohenjo-daro, walking or hiring bicycles is ideal for exploring the ancient site."</p>
+                <ul class="lists">
+
+                  <li><strong>◦ Nearest Airport :</strong> Mohenjo-daro Airport(MJD)</li>
+                  <li><strong>◦ Flight Price :</strong> $300 to $700, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $180 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 48 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section> <br>
+      <hr class="hrtags"> <br>
+      <!-- destination section -->
+      <section id="fairy">
+        <div class="Destination">
+          <div class="des-box1"data-aos="fade-up">
+            <h2 class="des-headings">Fairy Meadows (Nanga Parbat):</b></h2>
+            <p class="des-para"><strong class="sub-headings">Description:</strong> A stunning destination with
+              spectacular views of Nanga Parbat, also known as the "Killer Mountain." It's famous for trekking and
+              camping..</p>
+            <p class="des-para"><strong class="sub-headings">Price:</strong> $1,500 for a 7-day individual tour.</p>
+          </div> <br>
+          <div class="imgdiv d-flex justify-content-center" data-aos="fade-up">
+            <img src="fairy.png" alt="bali,Indonesia" class="img-fluid imges-des" style="border-radius: 20px;">
+          </div>
+        </div>
+        <!-- hide button -->
+        <div class="text-center" data-aos="fade-up">
+          <button class="btn" type="button" data-bs-toggle="collapse" data-bs-target="#hidecollapse8"
+            aria-expanded="false" aria-controls="hidecollapse8" id="seemore">
+            <b> See More</b>
+          </button>
+        </div>
+      </section>
+      <!-- destination section -->
+      <!-- adventures -->
+      <section id="advanture % adgallery">
+        <div class="row">
+          <div class="col-md 6">
+            <div class="adventre-txt collapse" id="hidecollapse8">
+              <section id="Activities">
+                <div class="adtivity-box">
+                  <h2 class="des-headings" style="font-size: 40px;">‣ Activities</h2>
+                  <p style="font-size: 18px; color: black;">Fairy Meadows offers thrilling activities! Trek to Nanga
+                    Parbat Base Camp, camp under starry skies, capture breathtaking views through photography, and
+                    explore picturesque landscapes on horseback. Experience adventure and serenity in this natural
+                    wonderland</p>
+                  <ul class="lists">
+                    <li>• Trekking</li>
+                    <li>• Camping</li>
+                    <li>• Photography</li>
+                    <li>• Horse-Riding</li>
+                  </ul>
+
+                </div>
+                <section id="Attraction">
+                  <div class="attraction-box collapse" id="hidecollapse8">
+                    <h2 class="des-headings" style="font-size: 35px; margin-top: 5px;">‣ Popular Tourist Attractions
+                    </h2>
+                    <p style="font-size: 18px; color: black;">Fairy Meadows offers thrilling experiences! Trek to Nanga
+                      Parbat Base Camp, camp under starry skies, and capture majestic views through photography or
+                      explore on horseback.</p>
+                    <ul class="lists">
+                      <li>• "Trekking: Fairy Meadows offers several trekking routes, with the trek to Nanga Parbat Base
+                        Camp being the most popular."</li>
+                      <li>• "Camping: Experience the thrill of camping in Fairy Meadows, surrounded by open skies and
+                        breathtaking mountain scenery.".</li>
+                      <li>• "Photography: Fairy Meadows' stunning beauty and natural landscapes offer ideal
+                        opportunities for captivating photography."</li>
+                      <li>• "Horse Riding: Explore Fairy Meadows on horseback and experience the majestic beauty of the
+                        mountains up close."</li>
+                    </ul>
+
+                  </div>
+                </section>
+              </section>
+            </div>
+          </div>
+          <!-- adveture end -->
+          <!-- advantaures gallery -->
+          <div class="col-md-6">
+            <!--des-gallery -->
+            <div class="des-gallery collapse" id="hidecollapse8">
+              <div class="gallery-head">
+                <h2 class="des-headings" style="text-align: center;">Fairy Meadows Adventures</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Experience Fairy Meadows' magic! Enjoy trekking to Nanga Parbat Base Camp, serene camping under the
+                  stars, breathtaking photography, and scenic horse riding amidst nature's splendor.</p>
+              </div>
+              <!-- carosel -->
+              <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner adcarousel">
+                  <div class="carousel-item active">
+                    <img src="fairy1.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="fairy2.png" class="d-block w-100" alt="..." width="500px">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="fairy3.png" class="d-block w-100" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="fairy4.png" class="d-block w-100" alt="...">
+                  </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button> -->
+              </div>
+              <!-- carousel -->
+
+            </div>
+            <!-- des-gallery -->
+          </div>
+          <!-- advantaures gallery -->
+        </div>
+      </section>
+      <!-- accommodation -->
+      <section id="accommodation">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-box collapse" id="hidecollapse8">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Hotel's</h3>
+                  <img src="fairyhotel.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-txt collapse" id="hidecollapse8" style="margin-top: 90px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Accommodations</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">
+                  Fairy Meadows offers various accommodations, including Fairy Meadows Cottages, Nanga Parbat Hotel, and
+                  Raikot Sarai Lodge.</p>
+                <ul class="lists">
+                  <li><strong>◦ Fairy Meadows Hotel :</strong> (5 Stars) - WiFi, Pool, Spa</li>
+                  <li><strong>◦ Fairy Meadows Backpackers :</strong> (3.5 Stars) - Free Breakfast, WiFi</li>
+                  <li><strong>◦Lake Resort :</strong> (4 Stars) - Lake view, Gym</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- transportation -->
+
+      <section id="transportation">
+        <div class="container collapse" id="hidecollapse8">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="accomma-txt" style="margin-top: 140px;">
+                <h2 class="des-headings" style="text-align: center;font-size: 35px;">‣ Transport Option</h2>
+                <p style="text-align: center; font-size: 18px; color: black;">" Fairy Meadows: Accessible via Gilgit
+                  Airport, Islamabad flights, Raikot Jeep services, or private transport."</p>
+                <ul class="lists">
+
+                  <li><strong>◦ Nearest Airport :</strong>Gilgit Airport</li>
+                  <li><strong>◦ Flight Price :</strong> $300 to $600, </li>
+                  <li><strong>◦ Local buses, Car rentals :</strong> $50 to $180 </li>
+                  <li><strong>◦ Estimated Travel Time :</strong> 48 hours</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="accomma-box">
+                <div class="hotel-img">
+                  <h3 class="sub-headings" style="text-align: center; font-size: 30px;">Transportation Service's</h3>
+                  <img src="ballitransport.png" alt="hotel" class="img-fluid" style="border-radius: 20px;">
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#book" class="boook">Book Now</a>
+        </div>
+      </section> <br>
+
+
+    </div>
+  </section>
+
+  <!-- activty -->
+  <section id="Activity" class="Activity">
+    <div class="main-txt" data-aos="fade-up">
+      <h1><span>A</span>ctivities</h1> <br>
+    </div>
+    <section class="packages" id="packages">
+
+      <div class="container">
+        <!-- advantur -->
+        <div class="main-txt " data-aos="fade-up">
+          <h1 class="text-start"><span>A</span>dventure <span>T</span>our</h1>
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+            <div class="card" >
+              <div class="dis">25% OFF</div>
+              <img src="img/skydive.jpg" alt="" class="hover">
+              <div class="card-body">
+                <h3>Dubai (UAE)</h3>
+                <h4>sky dive</h4>
+                <p class="mb-5">Admire Dubai from a new perspective and the best visibility possible, whilst falling at
+                  120mph. Fly up to 13,000ft into Dubai's sky before free falling for nearly 60 seconds. Feel an
+                  incredible adrenaline rush as you enjoy a once-in-a-lifetime experience.
+                  <br>
+                </p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Price: <strong>$190</strong> <span class="diss">$240</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="col-md-4 py-3 py-md-0"data-aos="fade-down">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/145.jpg" alt="">
+              <div class="card-body ">
+                <h3>Iceland</h3>
+                <h4>Glacier Hiking</h4>
+                <p class=" mb-4">Feel the ice under your feet on a guided tour of the Vatnajökull glacier from
+                  Jökulsárlón
+                  glacier lagoon. Discover the largest glacier in Iceland as you encounter crevasses and unforgettable
+                  scenery. <br><br><br></p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Price: <strong>$180</strong> <span class="diss">$180</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/244.jpg" alt="">
+              <div class="card-body ">
+                <h3>USA</h3>
+                <h4>Mountain Hikingt</h4>
+                <p class="mb-4">Get a taste for Moab Canyoneering as you explore the off-the-beaten-path Dad Gum Canyon,
+                  that you won't find in any guidebooks. Adventure through this little slot canyon, hike, and rappel
+                  through waterfalls and natural pools . <br></p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Price: <strong>$140</strong> <span class="diss">$175</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+      </div>
+
+    </section>
+    <!-- luxurye -->
+    <section class="packages" id="packages">
+      <div class="container">
+
+        <div class="main-txt " data-aos="fade-up">
+          <h1 class="text-start"><span>L</span>uxury <span>T</span>our <span></h1>
+
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/maldives.jpg" alt="">
+              <div class="card-body">
+                <h3>Maldives</h3>
+
+                <p>Exactly how big is big? The one-bedroom villas clock in at 6,286 square feet and the two-bedrooms
+                  at 9,224. While there are overwater villas out there with more square footage, these are the largest
+                  one- and two-bedroom villas available.
+                </p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$1500</strong></h6><br>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-down">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/heli.jpg" alt="">
+              <div class="card-body mb-3">
+                <h3>New York</h3>
+                <h4>helicopter tour</h4>
+                <p class="mb-5">enjoy a 12 to 15 minute tour of New York from the air. From the Statue of Liberty to
+                  Central Park you will enjoy a bird’s eye view of New York City. Upon landing, you will head to
+                  Chelsea Piers on the West side of the City. </p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$1578</strong> <span class="diss">$1973</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/Hot-Air-Balloon-Safaris-in-Africa.jpg" alt="">
+              <div class="card-body mb-2">
+                <h3>Africa</h3>
+                <h4>Hot air ballon
+                </h4>
+                <p class="mb-5">The older we get, the more our never-ending bucket list sneaks up on us, and it seems to
+                  get longer
+                  every year. The fact that many people consider taking a hot air balloon ride to be a must-do on this
+                  daunting list is virtually a dead giveaway.</p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$1179</strong> <span class="diss">$1474</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- family-->
+
+    <section class="packages" id="packages">
+      <div class="container">
+
+        <div class="main-txt " data-aos="fade-up">
+          <h1 class="text-start"><span>F</span>amily <span>T</span>our </h1>
+
+        </div>
+
+        <div class="row" style="margin-top: 30px;">
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/attractions_img1.jpg" alt="">
+              <div class="card-body mb-3">
+                <h3>California</h3>
+                <h4>Balboa Park</h4>
+                <p>Take a walk around the 1,200-acre Balboa Park, originally called City Park, and explore some of
+                  the museums, as well as the San Diego Zoo (see Tours in San Diego, California, for more
+                  information) and the other exhibits it’s home to. The park is open 24 hours a day, and the
+                  Visitors Center is open from 9:30 a.m. to 5:00 p.m.</p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$380</strong> <span class="diss">$475</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-down">
+
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/Toronto-city-at-night.jpg" alt="">
+              <div class="card-body">
+                <h3>Toronto canada</h3>
+                <h4>CN Tower</h4>
+                <p class="mb-3">The CN Tower is Toronto’s most recognizable landmark and one of the tallest
+                  freestanding structures in the world.Visitors can take a thrilling elevator ride to the
+                  observation deck, which offers stunning panoramic views of the city and Lake Ontario.For the
+                  adventurous, the EdgeWalk is a must-try experience, where you can walk hands-free around the
+                  tower’s edge.</p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$208</strong> <span class="diss">$260</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+            <div class="card">
+              <div class="dis">25% OFF</div>
+              <img src="img/end.jpg" alt="">
+              <div class="card-body">
+                <h3>Cost Rica</h3>
+                <h4>Zip Line tour</h4>
+                <p class="mb-5">Almost anyone of any age and physical condition can enjoy a Costa Rica zip line
+                  adventure as it is not strenuous. Secured into a harness and attached to a sturdy cable, you
+                  will have the opportunity to fly through the rainforest canopy and experience a bird’s eye view
+                  of the lively forest below.</p>
+                <div class="rating-box">
+                  <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <h6>Per Day: <strong>$270</strong> <span class="diss">$340</span></h6>
+                <a href="#book">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </section>
+
+
+
+
+
+
+  <!-- transport -->
+  <section class="Transport" id="Transaport">
+    <div class="container">
+
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>T</span>ransport</h1>
+      </div>
+
+      <div class="row" style="margin-top: 30px;">
+
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <img src="https://pakistantravelplaces.com/wp-content/uploads/2021/03/prado.jpeg" alt="">
+            <div class="card-body mt-2">
+              <h3>By cars</h3>
+              <h4>city to city and buy for rent </h4>
+              <p>
+                > Ac <br>> flexible seats <br>> and bests cars
+              </p>
+
+              <h6>Price: <strong>$100 to $500</strong></h6>
+              <a href="#book" class="boook">Book Now</a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-down">
+
+          <div class="card">
+            <img
+              src="https://c4.wallpaperflare.com/wallpaper/35/815/822/airplane-4k-backgrounds-hd-wallpaper-preview.jpg"
+              alt="">
+            <div class="card-body">
+              <h3>By Plane</h3>
+              <h4>country to country</h4>
+              <p>
+                > one time dinner free <br>> Busness class ticket <br>> caring air hostess
+              </p>
+
+              <h6>Price: <strong>$400 to $2000</strong></h6>
+              <a href="#book" class="boook">Book Now</a>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <img
+              src="https://rozefstourism.com/wp-content/uploads/2021/07/Toyotal-Coaster-at-Attabad-Lake-with-Rozefs-Tourism-tourists.jpg"
+              alt="">
+            <div class="card-body mt-4">
+              <h3>By Bus</h3>
+              <h4>city to city</h4>
+              <p>> Ac <br>> flexible bus <br>> best travel</p>
+
+
+              <h6>Price: <strong>$50 to $300</strong></h6>
+              <a href="#book" class="boook">Book Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+
+  <!-- booking -->
+  <section class="book" id="book" >
+    <div class="container">
+
+      <div class="main-text">
+        <h1><span>B</span>ooking</h1>
+      </div>
+
+      <div class="row">
+
+        <div class="col-md-6 py-3 py-md-0">
+          <div class="card" data-aos="fade-up">
+            <img src="book-img.png" alt="">
+          </div>
+        </div>
+
+        <div class="col-md-6 py-3 py-md-0" data-aos="fade-up">
+          <form id="bookingForm">
+
+            <input type="text" id="whereTo" class="form-control" placeholder="Where To" required><br>
+            <input type="text" id="whenTo" class="form-control" placeholder="When to" required><br>
+            <input type="text" id="persons" class="form-control" placeholder="person's" required><br>
+            <input type="date" id="arrivals" class="form-control" placeholder="Arrivals" required><br>
+            <input type="date" id="leaving" class="form-control" placeholder="Leaving" required><br>
+            <textarea id="details" class="form-control" rows="5" placeholder="Enter Your Name & Details"></textarea>
+            <input type="submit" value="Book Now" class="submit" required>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- special packeges -->
+  <section class="package" id="package">
+    <div class="container">
+
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>S</span>pecial <span>D</span>eals</h1>
+      </div>
+
+      <ul class="package-list">
+
+        <li class="mb-3" data-aos="fade-up">
+          <div class="package-card">
+
+            <figure class="card-banner">
+              <img decoding="async" src="pakistan2.png" alt="Experience The Great Holiday On Beach" loading="lazy">
+            </figure>
+
+            <div class="card-content">
+
+              <h3 class="h3 card-title">Experience The Great Vacation On Pakistan</h3>
+              <div class="justify">
+                <p class="card-text">
+                  <b>"Experience the Great Vacation in Pakistan"</b> promises an unforgettable adventure in one of the
+                  world’s most breathtakingly diverse countries. From the towering peaks of the Himalayas to the golden
+                  sands of the Arabian Sea, Pakistan offers a blend of nature, culture, and history that captivates the
+                  soul of every traveler.
+                </p>
+              </div>
+
+
+            </div>
+
+            <div class="card-price">
+
+              <div class="wrapper">
+
+                <p class="reviews">(25 reviews)</p>
+
+                <div class="card-rating">
+
+
+
+
+
+                </div>
+
+              </div>
+
+              <p class="price">
+                $50
+                <span>/ per person</span>
+              </p>
+
+              <button class="btn btn-secondary">Book Now</button>
+
+            </div>
+
+          </div>
+        </li>
+
+        <li class="mb-3" data-aos="fade-up">
+          <div class="package-card">
+
+            <figure class="card-banner">
+              <img src="https://i.pinimg.com/736x/d9/76/ce/d976cea3fb332ffdaaa2990eff45de05.jpg"
+                alt="Summer Holiday To The Oxolotan River" loading="lazy">
+            </figure>
+
+            <div class="card-content">
+
+              <h3 class="h3 card-title">Hurry And Watch Tower Bridge!!</h3>
+              <div class="justify">
+                <p class="card-text">
+                  <b>"Hurry and Watch Tower Bridge"</b> <br> beckons you to witness one of the world’s most iconic
+                  landmarks before the moment slips away. Standing tall over the River Thames, Tower Bridge is more than
+                  just an architectural marvel; it’s a symbol of London’s rich history and timeless grandeur.
+                </p>
+              </div>
+
+
+
+            </div>
+
+            <div class="card-price">
+
+              <div class="wrapper">
+
+                <p class="reviews">(20 reviews)</p>
+
+                <div class="card-rating">
+
+
+
+
+
+                </div>
+
+              </div>
+
+              <p class="price">
+                $100
+                <span>/ per person</span>
+              </p>
+
+              <button class="btn btn-secondary">Book Now</button>
+
+            </div>
+
+          </div>
+        </li>
+
+        <li class="mb-3" data-aos="fade-up">
+          <div class="package-card">
+
+            <figure class="card-banner">
+              <img decoding="async"
+                src="https://rukminim2.flixcart.com/image/850/1000/kzygpzk0/poster/q/a/m/medium-venice-italy-4k-5k-on-fine-art-paper-hd-quality-wallpaper-original-imagbukjukm6zyh7.jpeg?q=90&crop=false"
+                alt="Santorini Island's Weekend Vacation" loading="lazy">
+            </figure>
+
+            <div class="card-content">
+
+              <h3 class="h3 card-title">Go to Italy for seeing Colosseum</h3>
+              <div class="justify">
+                <p class="card-text">
+                  <b>"Go to Italy for Seeing the Colosseum"</b> <br> invites you to step back in time and witness the
+                  grandeur of one of the ancient world’s greatest architectural feats. The Colosseum, standing proudly
+                  in the heart of Rome, is a symbol of the might and culture of the Roman Empire, drawing millions of
+                  visitors every year.
+                </p>
+              </div>
+
+
+            </div>
+
+            <div class="card-price">
+
+              <div class="wrapper">
+
+                <p class="reviews">(40 reviews)</p>
+
+                <div class="card-rating">
+
+
+
+
+
+                </div>
+
+              </div>
+
+              <p class="price">
+                $80
+                <span>/ per person</span>
+              </p>
+
+              <button class="btn btn-secondary">Book Now</button>
+
+            </div>
+
+          </div>
+        </li>
+
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- services -->
+  <section class="services" id="services">
+    <div class="container">
+
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>S</span>ervices</h1>
+      </div>
+
+      <div class="row" style="margin-top: 30px;">
+
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <i class="fas fa-hotel"></i>
+            <div class="card-body">
+              <h3>Affordable Hotel</h3>
+              <p>At our affordable hotel, we believe that great travel experiences shouldn’t come with a hefty price
+                tag.</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <i class="fas fa-utensils"></i>
+            <div class="card-body">
+              <h3>Food & Drinks</h3>
+              <p>We offer a range of food and drink options designed to satisfy every palate while keeping your
+                budget
+                in mind.</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <i class="fas fa-bullhorn"></i>
+            <div class="card-body">
+              <h3>Safety Guide</h3>
+              <p>Your safety is our top priorities, and we want to ensure that your travel experience is as secure
+                and
+                enjoyable as possible.</p>
+            </div>
+          </div>
+
+        </div>
+
+
+
+      </div>
+
+
+      <div class="row" style="margin-top: 30px;" data-aos="fade-up">
+
+        <div class="col-md-4 py-3 py-md-0">
+
+          <div class="card">
+            <i class="fas fa-globe-asia"></i>
+            <div class="card-body">
+              <h3>Around The World</h3>
+              <p>Embark on the adventure of a lifetime and discover the beauty, diversity, and culture of
+                destinations
+                around the world.</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <i class="fas fa-plane"></i>
+            <div class="card-body">
+              <h3>Fastest Travel</h3>
+              <p>In today’s fast-paced world, getting from one destination to another quickly and efficiently is a
+                top
+                priority for many travelers.</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 py-3 py-md-0" data-aos="fade-up">
+
+          <div class="card">
+            <i class="fas fa-hiking"></i>
+            <div class="card-body">
+              <h3>Adventures</h3>
+              <p>If you seek excitement, challenge, and a break from the ordinary, then the world of adventure
+                travel
+                awaits you.</p>
+            </div>
+          </div>
+
+        </div>
+
+
+
+      </div>
+
+    </div>
+  </section>
+  <!-- filter-->
+   <!--Rating  reviews-->
+   <section id="rating">
+    <div class="container">
+      <div class="main-txt" data-aos="fade-up">
+        <h1><span>R</span>ating </h1>
+      </div>
+      <div class="row">
+        <div class="rating-box">
+          <div class="col-md-6 col-lg-5 col-xl-5">
+            <div class="rate-head">
+              <h2 class="all-rate">OverAll Rating</h2>
+              <h3 class="rate-num-head"><b>4.8</b></h3>
+              <p class="rate-num-sbhead">5.839 Rating</p> 
+              <div class="user-rating">
+                <p style="font-size: 18px; color: black;">"Rate your experience with us and help us make your next journey even better!"</p>
+                <p class="user-para">How would you rate this?</p>
+                <div class="user-star">
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+                </div>
+               </div>
+            </div>
+          </div>        
+        </div>
+        <div class="col-md--6 col-lg-5 col-xl-5">
+          <div class="feed-box">
+            <div class="main-txt" data-aos="fade-up">
+              <h1><span>F</span>eed<span>B</span>ack</h1>
+            </div>
+            <label for="name" class="feedlabels">Your Name (Optional):</label>
+            <input type="text" id="name" placeholder="Enter your name" class="input">
+            <br>
+            <label for="email" class="feedlabels">Your Email (Optional):</label>
+            <input type="email" id="email" placeholder="Enter your email address" class="input">
+            <br>
+            <label for="service" class="feedlabels">What service did you use?</label>
+            <select id="service" class="input" style="border: 1px solid #b5dae4;" >
+                <option value="tour-package">Tour Package</option>
+                <option value="accommodation">Accommodation</option>
+                <option value="transport">Transport</option>
+            </select> <br>
+            <label for="feedback" class="feedlabels">Your Feedback:</label> <br>
+            <textarea id="feedback" rows="4" cols="50" class="txt" placeholder="Tell us about your experience..."></textarea> <br>
+            <button type="submit" style="margin: 30px; padding: 10px; border-radius: 20px; border: 1px solid orange;background-color:    #ff9c1a; color: white;border-radius: 5px 5px 5px orange;">Submit Feedback</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+   </section>
+    <br> <hr class="hrtags"> <br>
+  <!--Rating reviews  -->
+ <!-- feedback -->
+   <!-- <section id="feedback">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="feed-box">
+            <div class="main-txt" data-aos="fade-up">
+              <h1><span>F</span>eed<span>B</span>ack</h1>
+            </div>
+            <label for="name" class="feedlabels">Your Name (Optional):</label>
+            <input type="text" id="name" placeholder="Enter your name" class="input">
+            <br>
+            <label for="email" class="feedlabels">Your Email (Optional):</label>
+            <input type="email" id="email" placeholder="Enter your email address" class="input">
+            <br>
+            <label for="service" class="feedlabels">What service did you use?</label>
+            <select id="service" class="input" style="border: 1px solid #b5dae4;" >
+                <option value="tour-package">Tour Package</option>
+                <option value="accommodation">Accommodation</option>
+                <option value="transport">Transport</option>
+            </select> <br>
+            <label for="feedback" class="feedlabels">Your Feedback:</label> <br>
+            <textarea id="feedback" rows="4" cols="50" class="txt" placeholder="Tell us about your experience..."></textarea> <br>
+            <button type="submit" style="margin: 30px; padding: 10px; border-radius: 20px; border: 1px solid orange;background-color:    #ff9c1a; color: white;border-radius: 5px 5px 5px orange;">Submit Feedback</button>
+          </div>
+        </div>
+      </div>
+    </div>
+   </section> -->
+  <!-- feedback -->
+  <!-- contact form -->
+  <section class="contact" id="contact">
+    <div class="main-txt" data-aos="fade-up">
+      <h1><span>C</span>ontact <span>U</span>s</h1>
+    </div>
+    <div class="section_container">
+      <div class="container contact_container">
+        <div class="contact_form" data-aos="fade-up">
+          <form id="contactForm" action="#" method="POST" >
+            <div class="field">
+              <label for="Name" style="color: black; font-weight: bolder;">Full Name</label>
+              <input type="text" id="Name" placeholder="Your Name" required />
+            </div>
+            <div class="field">
+              <label for="email" style="color: black;font-weight: bolder;">Your Email</label>
+              <input type="email" id="email" placeholder="Your Email" required />
+            </div>
+            <div class="field">
+              <label for="number" style="color: black;font-weight: bolder;">Your Number</label>
+              <input type="number" id="number" placeholder="Your Contact Number" required />
+            </div>
+            <div class="field">
+              <label for="textarea" style="font-weight: bolder;">Your Review</label>
+              <textarea name="textarea" id="textarea" placeholder="Your Message"></textarea>
+            </div>
+            <button type="button" class="button" id="submit" style="background-color: orange; color: white;">Submit</button><br><br>
+          </form>
+        </div>
+        <div class="contact_text" data-aos="fade-up">
+          <div class="contact_items">
+            <i class="bx bx-current-location"></i>
+            <div class="contact_details">
+              <h3>Our Location</h3>
+              <p>Karachi, Pakistan</p>
+            </div>
+          </div>
+          <div class="contact_items">
+            <i class="bx bxs-envelope" style="color:orange;"></i>
+            <div class="contact_details">
+              <h3>General Enquiries</h3>
+              <a href="mailto:TravelSmart@gmail.com">TravelSmart@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact_items">
+            <i class='bx bxl-whatsapp' style="color:green;font-size: 35px;"></i>
+            <div class="contact_details">
+              <h3>Call Us</h3>
+              <p>+92 123456789</p>
+            </div>
+          </div>
+          <div class="contact_items">
+            <i class="bx bxs-time-five"></i>
+            <div class="contact_details">
+              <h3>Our Timing</h3>
+              <p>Mon-Fri : 10:00 AM - 7:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="section_container">
+      <div class="footer_section">
+        <div class="footer_logo">
+          <a href="index.html">
+            <h2><span>T</span>ravel <span>S</span>mart</h2>
+          </a>
+
+        </div>
+        <div class="useful_links">
+          <h3 style="padding-left: 28px;">Useful Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#book">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="contact_us">
+          <h3 style="padding-left: 28px;">Contact</h3>
+          <ul>
+            <li>
+              <i class="bx bx-current-location"></i>
+              <span>Karachi, Pakistan</span>
+            </li>
+            <li>
+              <i class="bx bxs-phone-call"></i> <span>+92 3232894817</span>
+            </li>
+            <li>
+              <i class="bx bxs-time-five"></i>
+              <span>Mon-Sun : 10:00 AM - 7:00 PM</span>
+            </li>
+          </ul>
+        </div>
+        <div class="follow_us">
+          <h3 style="padding-left: 28px;">Follow Us</h3>
+          <ul class="example-2">
+            <li class="icon-content">
+              <a href="#" aria-label="LinkedIn" data-social="linkedin">
+                <div class="filled"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-linkedin" viewBox="0 0 16 16" xml:space="preserve">
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                    fill="currentColor"></path>
+                </svg>
+              </a>
+              <div class="tooltip">LinkedIn</div>
+            </li>
+            <li class="icon-content">
+              <a href="#" aria-label="GitHub" data-social="github">
+                <div class="filled"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github"
+                  viewBox="0 0 16 16" xml:space="preserve">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"
+                    fill="currentColor"></path>
+                </svg>
+              </a>
+              <div class="tooltip">GitHub</div>
+            </li>
+            <li class="icon-content">
+              <a href="#" aria-label="Instagram" data-social="instagram">
+                <div class="filled"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                  class="bi bi-instagram" viewBox="0 0 16 16" xml:space="preserve">
+                  <path
+                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                    fill="currentColor"></path>
+                </svg>
+              </a>
+              <div class="tooltip">Instagram</div>
+            </li>
+            <li class="icon-content">
+              <a href="https://youtube.com " target="_blank" aria-label="Youtube" data-social="youtube">
+                <div class="filled"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube"
+                  viewBox="0 0 16 16" xml:space="preserve">
+                  <path
+                    d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                    fill="currentColor"></path>
+                </svg>
+              </a>
+              <div class="tooltip">Youtube</div>
+            </li>
+          </ul>
+        </div>
+      </div><br><br>
+      <p class="copyright">All Rights Reserved | © 1998 - 2024 | Flavors, Inc. or its affiliates </p>
+      <p class="copyright">Created By : Tech Wizards</p>
+    </div>
+  </footer>
+
+
+  <section id="fillter">
+    <!-- Modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+      aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-head d-flex justify-content-between">
+            <h1 class="modal-sbhead " id="staticBackdropLabel">Filters :</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" id="filbtn"
+              style="margin: 10px;"></button>
+          </div>
+          <div class="modal-body2">
+            <!-- categories filters -->
+            <label for="category" class="labels">Destination :</label>
+            <select id="category" class="filteroptions">
+              <option value="all">All Categories</option>
+              <option value="Bali">Bali ,Indonesia</option>
+              <option value="Eiffi Tower">Eiffi Tower ,Paris</option>
+              <option value="Mount Fauji">Japan ,Mount Fauji</option>
+              <option value="Venice Canals">Italy,Venice Canals</option>
+              <option value="Santorini">Santorini,Greece</option>
+              <option value="marree">Pakistan,Marree</option>
+              <option value="hunza">Hunza Valley (Gilgit-Baltistan)</option>
+              <option value="mohen">Mohenjo-daro (Sindh)</option>
+              <option value="fairee">Fairy Meadows (Nanga Parbat)</option>
+            </select> <br>
+            <!-- type filters -->
+            <label for="type" class="labels">Activities :</label>
+            <select id="type" class="filteroptions">
+              <option value="all">All Types</option>
+              <option value="advantur tour">advantur tour</option>
+              <option value="Luxury Tour">Luxury Tour </option>
+              <option value="Family Tour">Family Tour</option>
+              <option value="Snorkeling">Snorkeling</option>
+              <option value="Jet skiing">Jet skiing</option>
+              <option value="Paragliding">Paragliding</option>
+            </select> <br>
+            <!-- price range filter -->
+            <label for="price" class="labels">Price Range :</label>
+            <select id="price" class="filteroptions">
+              <option value="all">All Prices</option>
+              <option value="$0- $1,200">$0 - $1,200 PKR</option>
+              <option value="$4,200-$7,200">$4,200 - $7,200 PKR</option>
+              <option value="$7,200-$9,200">$7,200 - $9,200 PKR</option>
+            </select> <br>
+            <!-- apply button -->
+            <div class="applydiv d-flex justify-content-center">
+              <button type="button" class="btnfil2" id="applyFilters">Apply Filters</button>
+            </div>
+          </div>
+          <!-- filters products  -->
+          <div id="products ">
+            <div class="product" data-category="Bali" data-type="Paragliding" data-price="$1,200"
+              style="display: none; text-align: center; padding: 10px; font-size: 18px;">
+              <b><a href="#Bali" class="fillink">Bali, Indonesia</a></b>
+            </div>
+            <div class="product" data-category="Eiffi Tower" data-type="Jet skiing" data-price="$4,200"
+              style="display: none; text-align: center; padding: 10px; font-size: 18px;">
+              <b><a href="#eiffitower" class="fillink">Eiffi Tower, Paris</a></b>
+            </div>
+            <div class="product" data-category="Mount Fauji" data-type="Snorkeling" data-price="$5,200"
+              style="display: none; text-align: center; padding: 10px; font-size: 18px;">
+              <b><a href="#mount" class="fillink">Mount Fuji, Japan</a></b>
+            </div>
+            <div class="product" data-category="Venice Canals" data-type="Hiking" data-price="$7,200"
+              style="display: none; text-align: center; padding: 10px; font-size: 18px;">
+              <b><a href="#canals" class="fillink">Venice Canals, Italy</a></b>
+            </div>
+            <div class="product" data-category="Santorini" data-type="Boating" data-price="$9,200"
+              style="display: none; text-align: center; padding: 10px ;font-size: 18px;">
+              <b> <a href="#santi " class="fillink">Santorini, Greece</a></b>
+            </div>
+
+            <div class="product" data-category="marree" data-type="" data-price="$1,000"
+              style="display: none; text-align: center; padding: 10px ;font-size: 18px;">
+              <b> <a href="#pak " class="fillink">Pakistan,Marree</a></b>
+            </div>
+
+            <div class="product" data-category="hunza" data-type="" data-price="$1,000"
+              style="display: none; text-align: center; padding: 10px ;font-size: 18px;">
+              <b> <a href="#huza " class="fillink">Hunza Valley (Gilgit-Baltistan)</a></b>
+            </div>
+            <div class="product" data-category="mohen" data-type="" data-price="$1,100"
+              style="display: none; text-align: center; padding: 10px ;font-size: 18px;">
+              <b> <a href="#Mohenjo-daro" class="fillink">Mohenjo-daro (Sindh)</a></b>
+            </div>
+            <div class="product" data-category="fairee" data-type="" data-price="$1,500"
+              style="display: none; text-align: center; padding: 10px ;font-size: 18px;">
+              <b> <a href="#fairy" class="fillink"> Fairy Meadows(Nanga Parbat)</a></b>
+            </div>
+            <!-- moreee products -->
+          </div>
+        </div>
+      </div>
+  </section>
+
+
+
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <!-- jquery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- aos -->
+
+
+
+  <!-- jQuery filters -->
+
+  <script>
+    $(document).ready(function () {
+      $('#applyFilters').on('click', function () {
+        var selectedCategory = $('#category').val();
+        var selectedType = $('#type').val();
+        var selectedPrice = $('#price').val();
+
+
+        $('.product').each(function () {
+          var productCategory = $(this).data('category');
+          var productType = $(this).data('type');
+          var productPrice = $(this).data('price');
+
+          // Price filtering 
+          var priceMatch = false;
+          if (selectedPrice === 'all') {
+            priceMatch = true;
+          } else if (selectedPrice === "$0- $1,200" && productPrice <= "$1,200") {
+            priceMatch = true;
+          } else if (selectedPrice === "$4,200-$7,200" && productPrice >= "$4,200" && productPrice <= "$7,200") {
+            priceMatch = true;
+          } else if (selectedPrice === "$7,200-$9,200" && productPrice >= "$7,200" && productPrice <= "$9,200") {
+            priceMatch = true;
+          }
+
+
+          if ((selectedCategory === 'all' || productCategory === selectedCategory) &&
+            (selectedType === 'all' || productType === selectedType) &&
+            priceMatch) {
+            $(this).show();
+          } else {
+            $(this).hide();
+          }
+        });
+
+        $('.product').click(function () {
+          $('#staticBackdrop').modal('hide');
+
+        });
+      })
+    });
+
+
+    // review
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+      const stars = card.querySelectorAll(".stars i");
+
+      stars.forEach((star, index1) => {
+        star.addEventListener("click", () => {
+          stars.forEach((star, index2) => {
+            index1 >= index2 ? star.classList.add("active") : star.classList.remove("active");
+          });
+        });
+      });
+    });
+
+    // json
+
+    document.getElementById('bookingForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const formData = {
+        whereTo: document.getElementById('whereTo').value,
+        whenTo: document.getElementById('whenTo').value,
+        persons: document.getElementById('persons').value,
+        arrivals: document.getElementById('arrivals').value,
+        leaving: document.getElementById('leaving').value,
+        details: document.getElementById('details').value
+      };
+      const jsonData = JSON.stringify(formData);
+      function downloadJSON(data, filename) {
+        const jsonFile = new Blob([data], { type: 'application/json' });
+        const downloadLink = document.createElement('a');
+        downloadLink.href = URL.createObjectURL(jsonFile);
+        downloadLink.download = filename;
+        downloadLink.click();
+      }
+      downloadJSON(jsonData, 'bookingData.json');
+      alert('Your booking data has been saved as a JSON file!');
+    });
+
+
+
+
+    document.getElementById('submit').addEventListener('click', function () {
+
+      const name = document.getElementById('Name').value;
+      const email = document.getElementById('email').value;
+      const number = document.getElementById('number').value;
+      const review = document.getElementById('textarea').value;
+
+
+      const formData = {
+        fullName: name,
+        email: email,
+        contactNumber: number,
+        message: review
+      };
+
+
+      const jsonData = JSON.stringify(formData);
+
+
+      function downloadJSON(data, filename) {
+        const blob = new Blob([data], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+
+      downloadJSON(jsonData, 'contactData.json');
+
+
+      alert('Your contact details have been saved as a JSON file!');
+    });
+
+
+
+  </script>
+
+  <!-- rating star jQuery -->
+<script>
+  $(document).ready(function() {
+    const stars = $('.user-star i');
+    stars.each(function (idx) {
+      $(this).on('click', function () {
+        stars.each(function (i) {
+          if (i <= idx) {
+            $(this).removeClass('fa-regular fa-star').addClass('fa-solid fa-star');
+          } else {
+            $(this).removeClass('fa-solid fa-star').addClass('fa-regular fa-star');
+          }
+        });
+      });
+    });
+  });
+  </script>
+
+</body>
+
+</html>
